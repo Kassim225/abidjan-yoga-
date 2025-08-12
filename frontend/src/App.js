@@ -341,7 +341,7 @@ const HomePage = () => {
             </div>
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1602827114685-efbb2717da9f" 
+                src="https://images.unsplash.com/photo-1653656091426-fccb7d212f7a" 
                 alt="Studio de yoga" 
                 className="w-full h-96 object-cover rounded-2xl shadow-2xl"
               />
