@@ -537,10 +537,256 @@ const Footer = () => {
 // Simple page components (placeholder for now)
 const AboutPage = () => (
   <div className="pt-24 min-h-screen bg-cream-50">
-    <div className="max-w-4xl mx-auto px-4 py-16">
-      <h1 className="text-4xl font-serif text-sage-800 mb-8">À propos d'Abidjan Yoga Studio</h1>
-      <p className="text-lg text-sage-600">Contenu à venir...</p>
-    </div>
+    {/* Hero Section */}
+    <section className="relative py-20 bg-gradient-to-br from-sage-50 to-cream-100">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h1 className="text-5xl md:text-6xl font-serif font-light text-sage-800 mb-6">
+              Notre histoire
+            </h1>
+            <p className="text-xl text-sage-600 mb-6 leading-relaxed">
+              Né d'une passion profonde pour le yoga et d'un désir de créer un espace 
+              de paix au cœur d'Abidjan, notre studio est devenu un refuge où chacun 
+              peut découvrir son potentiel intérieur.
+            </p>
+            <p className="text-lg text-sage-600 mb-8">
+              Depuis notre ouverture, nous avons guidé des centaines de personnes 
+              vers l'équilibre, la sérénité et la découverte de soi à travers 
+              une pratique authentique du yoga.
+            </p>
+            <div className="flex items-center space-x-8">
+              <div>
+                <div className="text-3xl font-serif font-bold text-sage-800">500+</div>
+                <div className="text-sm text-sage-600">Élèves formés</div>
+              </div>
+              <div>
+                <div className="text-3xl font-serif font-bold text-sage-800">5</div>
+                <div className="text-sm text-sage-600">Ans d'expérience</div>
+              </div>
+              <div>
+                <div className="text-3xl font-serif font-bold text-sage-800">3</div>
+                <div className="text-sm text-sage-600">Instructeurs certifiés</div>
+              </div>
+            </div>
+          </div>
+          <div className="relative">
+            <img 
+              src="https://images.unsplash.com/photo-1506126613408-eca07ce68773" 
+              alt="Méditation paisible" 
+              className="w-full h-96 object-cover rounded-2xl shadow-2xl"
+            />
+            <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gold-200 rounded-full opacity-60"></div>
+            <div className="absolute -top-6 -right-6 w-24 h-24 bg-sage-200 rounded-full opacity-60"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Mission & Values Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-4">
+            Notre mission
+          </h2>
+          <p className="text-lg text-sage-600 max-w-3xl mx-auto">
+            Créer un espace bienveillant où chaque personne peut découvrir 
+            l'harmonie entre corps, esprit et âme à travers une pratique authentique du yoga
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+          <Card className="border-none shadow-lg bg-sage-50 hover:shadow-xl transition-shadow duration-300">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-sage-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Heart className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800">Bienveillance</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sage-600 text-center">
+                Nous cultivons un environnement d'amour et d'acceptation où chacun 
+                peut grandir à son rythme, sans jugement.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-sage-50 hover:shadow-xl transition-shadow duration-300">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-gold-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Mountain className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800">Authenticité</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sage-600 text-center">
+                Nous enseignons le yoga traditionnel dans le respect des traditions 
+                anciennes adaptées à la vie moderne.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-sage-50 hover:shadow-xl transition-shadow duration-300">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-sage-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Users className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800">Communauté</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sage-600 text-center">
+                Nous créons des liens profonds entre nos membres, formant 
+                une famille spirituelle unie par la pratique du yoga.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Instructors Section */}
+    <section className="py-20 bg-gradient-to-br from-cream-50 to-sage-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-4">
+            Nos enseignants
+          </h2>
+          <p className="text-lg text-sage-600 max-w-2xl mx-auto">
+            Rencontrez nos instructeurs passionnés et expérimentés qui vous guideront 
+            sur le chemin de la découverte de soi
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {/* Instructor 1 */}
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-300 group">
+            <div className="relative overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1554244933-d876deb6b2ff" 
+                alt="Marie Kouassi" 
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+            <CardHeader>
+              <CardTitle className="text-xl font-serif text-sage-800">Marie Kouassi</CardTitle>
+              <CardDescription className="text-sage-600">Fondatrice & Instructrice Senior</CardDescription>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sage-600 mb-4">
+                Avec plus de 10 ans d'expérience, Marie a formé des centaines d'élèves. 
+                Spécialiste du Hatha Yoga et de la méditation.
+              </p>
+              <div className="flex items-center space-x-2">
+                <Badge className="bg-sage-100 text-sage-700">Hatha Yoga</Badge>
+                <Badge className="bg-gold-100 text-gold-700">Méditation</Badge>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Instructor 2 */}
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-300 group">
+            <div className="relative overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1717839419301-75b91d4b5f7e" 
+                alt="Koffi Asante" 
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+            <CardHeader>
+              <CardTitle className="text-xl font-serif text-sage-800">Koffi Asante</CardTitle>
+              <CardDescription className="text-sage-600">Instructeur Vinyasa Flow</CardDescription>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sage-600 mb-4">
+                Passionné par le mouvement et la fluidité, Koffi apporte énergie 
+                et dynamisme à ses cours de Vinyasa Flow.
+              </p>
+              <div className="flex items-center space-x-2">
+                <Badge className="bg-sage-100 text-sage-700">Vinyasa Flow</Badge>
+                <Badge className="bg-gold-100 text-gold-700">Power Yoga</Badge>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Instructor 3 */}
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-300 group">
+            <div className="relative overflow-hidden">
+              <img 
+                src="https://images.pexels.com/photos/1051838/pexels-photo-1051838.jpeg" 
+                alt="Fatou Sanogo" 
+                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+            <CardHeader>
+              <CardTitle className="text-xl font-serif text-sage-800">Fatou Sanogo</CardTitle>
+              <CardDescription className="text-sage-600">Spécialiste Méditation & Bien-être</CardDescription>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sage-600 mb-4">
+                Experte en méditation et techniques de relaxation, Fatou guide 
+                ses élèves vers la paix intérieure et la pleine conscience.
+              </p>
+              <div className="flex items-center space-x-2">
+                <Badge className="bg-sage-100 text-sage-700">Méditation</Badge>
+                <Badge className="bg-gold-100 text-gold-700">Yoga Nidra</Badge>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Philosophy Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-8">
+          Notre philosophie
+        </h2>
+        <div className="prose prose-lg mx-auto text-sage-600">
+          <p className="text-xl leading-relaxed mb-6">
+            "Le yoga n'est pas une pratique que l'on fait, c'est un mode de vie que l'on adopte. 
+            C'est l'union harmonieuse entre le mouvement et la respiration, entre l'effort et la détente, 
+            entre l'individuel et l'universel."
+          </p>
+          <p className="text-lg leading-relaxed mb-6">
+            Chez Abidjan Yoga Studio, nous croyons que chaque personne porte en elle 
+            une sagesse innée et une capacité naturelle à l'équilibre. Notre rôle 
+            est de créer un espace sûr et bienveillant où cette sagesse peut s'épanouir.
+          </p>
+          <p className="text-lg leading-relaxed">
+            Nous honorons la tradition millénaire du yoga tout en l'adaptant 
+            aux besoins de la vie moderne à Abidjan. Notre approche intègre 
+            les postures physiques (asanas), les techniques de respiration (pranayama), 
+            et la méditation pour offrir une expérience complète et transformatrice.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    {/* Call to Action */}
+    <section className="py-20 bg-gradient-to-r from-sage-600 to-sage-700 text-white">
+      <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+        <h2 className="text-4xl md:text-5xl font-serif font-light mb-6">
+          Rejoignez notre famille
+        </h2>
+        <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto">
+          Découvrez comment le yoga peut transformer votre vie. 
+          Venez nous rencontrer et ressentez l'énergie bienveillante de notre communauté.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button size="lg" className="bg-white text-sage-700 hover:bg-cream-50 px-8 py-4 rounded-full text-lg font-medium">
+            Réserver un cours d'essai
+          </Button>
+          <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-sage-700 px-8 py-4 rounded-full text-lg font-medium">
+            Nous contacter
+          </Button>
+        </div>
+      </div>
+    </section>
   </div>
 );
 
