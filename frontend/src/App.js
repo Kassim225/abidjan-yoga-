@@ -843,10 +843,384 @@ const AboutPage = () => (
 
 const CoursesPage = () => (
   <div className="pt-24 min-h-screen bg-cream-50">
-    <div className="max-w-4xl mx-auto px-4 py-16">
-      <h1 className="text-4xl font-serif text-sage-800 mb-8">Nos cours de yoga</h1>
-      <p className="text-lg text-sage-600">Contenu à venir...</p>
-    </div>
+    {/* Hero Section */}
+    <section className="relative py-20 bg-gradient-to-br from-sage-50 to-cream-100">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12">
+          <h1 className="text-5xl md:text-6xl font-serif font-light text-sage-800 mb-6">
+            Nos cours de yoga
+          </h1>
+          <p className="text-2xl md:text-3xl font-serif font-light text-gold-600 mb-6">
+            Un yoga pour chaque corps, chaque esprit, chaque journée
+          </p>
+          <p className="text-xl text-sage-600 max-w-4xl mx-auto leading-relaxed">
+            Chez Abidjan Yoga Studio, nous croyons que chaque personne a des besoins uniques. 
+            C'est pourquoi nous proposons une variété de styles de yoga adaptés à tous les niveaux — 
+            du débutant complet au pratiquant expérimenté.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    {/* Yoga Styles Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-4">
+            Nos styles de yoga
+          </h2>
+          <p className="text-lg text-sage-600 max-w-2xl mx-auto">
+            Découvrez notre gamme complète de cours conçus pour nourrir votre corps et votre esprit
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {/* Hatha Yoga */}
+          <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <div className="relative h-48 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1622587133988-70349a7942c8" 
+                alt="Hatha Yoga" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+              <Badge className="absolute top-4 left-4 bg-sage-600 text-white">Débutant</Badge>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="text-xl font-serif font-semibold">Hatha Yoga</h3>
+              </div>
+            </div>
+            <CardContent className="p-6">
+              <p className="text-sage-600 leading-relaxed mb-4">
+                Une pratique douce et progressive, idéale pour apprendre les postures de base 
+                et améliorer sa respiration.
+              </p>
+              <div className="flex items-center justify-between">
+                <span className="text-gold-600 font-semibold">À partir de 8 000 FCFA</span>
+                <Button size="sm" className="bg-sage-600 hover:bg-sage-700 text-white rounded-full">
+                  Réserver
+                </Button>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Vinyasa Yoga */}
+          <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <div className="relative h-48 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1651525764807-792769578760" 
+                alt="Vinyasa Yoga" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+              <Badge className="absolute top-4 left-4 bg-gold-600 text-white">Intermédiaire</Badge>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="text-xl font-serif font-semibold">Vinyasa Yoga</h3>
+              </div>
+            </div>
+            <CardContent className="p-6">
+              <p className="text-sage-600 leading-relaxed mb-4">
+                Un enchaînement fluide de mouvements synchronisés avec la respiration, 
+                pour renforcer le corps et calmer l'esprit.
+              </p>
+              <div className="flex items-center justify-between">
+                <span className="text-gold-600 font-semibold">À partir de 8 000 FCFA</span>
+                <Button size="sm" className="bg-sage-600 hover:bg-sage-700 text-white rounded-full">
+                  Réserver
+                </Button>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Yin Yoga */}
+          <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <div className="relative h-48 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1612991977455-7bf9e67d899c" 
+                alt="Yin Yoga" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+              <Badge className="absolute top-4 left-4 bg-sage-600 text-white">Tous niveaux</Badge>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="text-xl font-serif font-semibold">Yin Yoga</h3>
+              </div>
+            </div>
+            <CardContent className="p-6">
+              <p className="text-sage-600 leading-relaxed mb-4">
+                Des postures tenues plus longtemps pour étirer en profondeur les muscles 
+                et libérer les tensions.
+              </p>
+              <div className="flex items-center justify-between">
+                <span className="text-gold-600 font-semibold">À partir de 8 000 FCFA</span>
+                <Button size="sm" className="bg-sage-600 hover:bg-sage-700 text-white rounded-full">
+                  Réserver
+                </Button>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Yoga Doux & Relaxation */}
+          <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <div className="relative h-48 overflow-hidden">
+              <img 
+                src="https://images.pexels.com/photos/7077815/pexels-photo-7077815.jpeg" 
+                alt="Yoga Doux" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+              <Badge className="absolute top-4 left-4 bg-cream-600 text-white">Débutant</Badge>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="text-xl font-serif font-semibold">Yoga Doux & Relaxation</h3>
+              </div>
+            </div>
+            <CardContent className="p-6">
+              <p className="text-sage-600 leading-relaxed mb-4">
+                Parfait pour relâcher le stress et favoriser la récupération physique et mentale.
+              </p>
+              <div className="flex items-center justify-between">
+                <span className="text-gold-600 font-semibold">À partir de 8 000 FCFA</span>
+                <Button size="sm" className="bg-sage-600 hover:bg-sage-700 text-white rounded-full">
+                  Réserver
+                </Button>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Méditation & Pranayama */}
+          <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <div className="relative h-48 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1728292257977-cc06b93e1c32" 
+                alt="Méditation" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+              <Badge className="absolute top-4 left-4 bg-gold-600 text-white">Tous niveaux</Badge>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="text-xl font-serif font-semibold">Méditation & Pranayama</h3>
+              </div>
+            </div>
+            <CardContent className="p-6">
+              <p className="text-sage-600 leading-relaxed mb-4">
+                Techniques de respiration et de pleine conscience pour retrouver la clarté et la sérénité.
+              </p>
+              <div className="flex items-center justify-between">
+                <span className="text-gold-600 font-semibold">À partir de 8 000 FCFA</span>
+                <Button size="sm" className="bg-sage-600 hover:bg-sage-700 text-white rounded-full">
+                  Réserver
+                </Button>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Levels Section */}
+    <section className="py-20 bg-gradient-to-br from-cream-50 to-sage-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-4">
+            Nos niveaux
+          </h2>
+          <p className="text-lg text-sage-600 max-w-2xl mx-auto">
+            Quel que soit votre niveau, nous avons le cours parfait pour vous accompagner dans votre évolution
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-sage-500 to-sage-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <User className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-2xl font-serif text-sage-800">Débutant</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Idéal pour découvrir le yoga, apprendre les bases et développer la confiance. 
+                Nous vous guidons pas à pas dans votre première expérience du yoga.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-gold-500 to-gold-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Star className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-2xl font-serif text-sage-800">Intermédiaire</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Pour approfondir sa pratique et explorer de nouvelles postures et techniques. 
+                Perfectionnez votre alignement et votre force intérieure.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-sage-600 to-sage-700 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Award className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-2xl font-serif text-sage-800">Avancé</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Pour les pratiquants souhaitant relever de nouveaux défis physiques et mentaux. 
+                Explorez les postures avancées et la méditation profonde.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Schedule & Booking Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-6">
+              Horaires et réservations
+            </h2>
+            <p className="text-lg text-sage-600 mb-6 leading-relaxed">
+              Nous proposons des cours en matinée, après-midi et soirée, en semaine comme le week-end. 
+              Vous pouvez consulter notre planning en ligne et réserver directement votre place.
+            </p>
+            <p className="text-lg text-sage-600 mb-8 leading-relaxed">
+              Les cours sont disponibles en présentiel au studio et en ligne via Zoom.
+            </p>
+            <div className="space-y-4">
+              <div className="flex items-center">
+                <Clock className="h-5 w-5 text-sage-600 mr-3" />
+                <span className="text-sage-700">Cours matinaux : 7h00 - 9h00</span>
+              </div>
+              <div className="flex items-center">
+                <Sun className="h-5 w-5 text-gold-600 mr-3" />
+                <span className="text-sage-700">Cours après-midi : 12h00 - 14h00</span>
+              </div>
+              <div className="flex items-center">
+                <Moon className="h-5 w-5 text-sage-600 mr-3" />
+                <span className="text-sage-700">Cours soirée : 18h00 - 20h00</span>
+              </div>
+            </div>
+          </div>
+          <div className="relative">
+            <img 
+              src="https://images.unsplash.com/photo-1653656091426-fccb7d212f7a" 
+              alt="Planning des cours" 
+              className="w-full h-96 object-cover rounded-2xl shadow-2xl"
+            />
+            <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gold-200 rounded-full opacity-60"></div>
+            <div className="absolute -top-6 -right-6 w-24 h-24 bg-sage-200 rounded-full opacity-60"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Pricing Section */}
+    <section className="py-20 bg-gradient-to-br from-sage-50 to-cream-100">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-4">
+            Nos tarifs
+          </h2>
+          <p className="text-lg text-sage-600 max-w-2xl mx-auto">
+            Des formules flexibles pour s'adapter à votre rythme et votre budget
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {/* Single Session */}
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2 text-center">
+            <CardHeader className="pb-4">
+              <CardTitle className="text-2xl font-serif text-sage-800 mb-2">Séance unique</CardTitle>
+              <div className="text-4xl font-bold text-gold-600 mb-2">8 000</div>
+              <div className="text-sage-600">FCFA</div>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sage-600 mb-6">Parfait pour essayer nos cours et découvrir notre approche du yoga</p>
+              <Button className="w-full bg-sage-600 hover:bg-sage-700 text-white rounded-full py-3">
+                Réserver maintenant
+              </Button>
+            </CardContent>
+          </Card>
+
+          {/* 5 Sessions Card */}
+          <Card className="border-none shadow-xl bg-white hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 text-center relative overflow-hidden">
+            <div className="absolute top-0 left-0 right-0 bg-gradient-to-r from-gold-500 to-gold-600 text-white py-2 text-sm font-medium">
+              PLUS POPULAIRE
+            </div>
+            <CardHeader className="pb-4 pt-8">
+              <CardTitle className="text-2xl font-serif text-sage-800 mb-2">Carte de 5 cours</CardTitle>
+              <div className="text-4xl font-bold text-gold-600 mb-2">35 000</div>
+              <div className="text-sage-600">FCFA</div>
+              <div className="text-sm text-sage-500">7 000 FCFA / cours</div>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sage-600 mb-6">Économisez 5 000 FCFA et bénéficiez d'une plus grande flexibilité</p>
+              <Button className="w-full bg-gold-600 hover:bg-gold-700 text-white rounded-full py-3">
+                Acheter la carte
+              </Button>
+            </CardContent>
+          </Card>
+
+          {/* Monthly Unlimited */}
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2 text-center">
+            <CardHeader className="pb-4">
+              <CardTitle className="text-2xl font-serif text-sage-800 mb-2">Abonnement mensuel</CardTitle>
+              <div className="text-4xl font-bold text-gold-600 mb-2">60 000</div>
+              <div className="text-sage-600">FCFA</div>
+              <div className="text-sm text-sage-500">Illimité</div>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sage-600 mb-6">Accès illimité à tous nos cours, la liberté de pratiquer quand vous voulez</p>
+              <Button className="w-full bg-sage-600 hover:bg-sage-700 text-white rounded-full py-3">
+                S'abonner
+              </Button>
+            </CardContent>
+          </Card>
+        </div>
+
+        <div className="text-center mt-12">
+          <p className="text-sage-600 text-lg">
+            Des tarifs spéciaux sont proposés pour les étudiants et les familles.
+          </p>
+          <Button variant="outline" className="mt-4 border-sage-600 text-sage-600 hover:bg-sage-600 hover:text-white rounded-full px-8">
+            Voir les tarifs spéciaux
+          </Button>
+        </div>
+      </div>
+    </section>
+
+    {/* Call to Action */}
+    <section className="py-20 bg-gradient-to-r from-sage-600 via-sage-700 to-sage-800 text-white relative overflow-hidden">
+      <div className="absolute inset-0 opacity-10">
+        <div className="absolute top-10 left-10 w-24 h-24 border border-white rounded-full"></div>
+        <div className="absolute top-20 right-20 w-16 h-16 border border-white rounded-full"></div>
+        <div className="absolute bottom-10 left-1/3 w-20 h-20 border border-white rounded-full"></div>
+      </div>
+      
+      <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 relative z-10">
+        <h2 className="text-4xl md:text-5xl font-serif font-light mb-6">
+          Prêt à commencer votre voyage ?
+        </h2>
+        <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto leading-relaxed">
+          Rejoignez-nous pour votre premier cours et découvrez comment le yoga peut 
+          transformer votre quotidien. Votre corps et votre esprit vous remercieront.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button size="lg" className="bg-white text-sage-700 hover:bg-cream-50 px-8 py-4 rounded-full text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300">
+            Réserver mon premier cours
+          </Button>
+          <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-sage-700 px-8 py-4 rounded-full text-lg font-medium transition-all duration-300">
+            Voir le planning
+          </Button>
+        </div>
+      </div>
+    </section>
   </div>
 );
 
