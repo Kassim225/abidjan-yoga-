@@ -131,7 +131,7 @@ const HomePage = () => {
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1608405059861-b21a68ae76a2" 
+            src="https://images.unsplash.com/photo-1554244933-d876deb6b2ff" 
             alt="Yoga en groupe" 
             className="w-full h-full object-cover"
           />
