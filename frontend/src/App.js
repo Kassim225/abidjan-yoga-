@@ -557,7 +557,7 @@ const AboutPage = () => (
             </p>
             <div className="flex items-center space-x-8">
               <div>
-                <div className="text-3xl font-serif font-bold text-sage-800">850+</div>
+                <div className="text-3xl font-serif font-bold text-sage-800">50+</div>
                 <div className="text-sm text-sage-600">Vies transformées</div>
               </div>
               <div>
