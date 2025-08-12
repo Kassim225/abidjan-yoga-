@@ -283,7 +283,7 @@ const HomePage = () => {
             <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300">
               <div className="relative h-48 overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/reserve/YEc7WB6ASDydBTw6GDlF_antalya-beach-lulu.jpg" 
+                  src="https://images.unsplash.com/photo-1728292257977-cc06b93e1c32" 
                   alt="Méditation" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
