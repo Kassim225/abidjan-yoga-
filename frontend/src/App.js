@@ -21,6 +21,7 @@ import {
   Leaf,
   Mountain,
   Sun,
+  Moon,
   User,
   BookOpen,
   Award,
