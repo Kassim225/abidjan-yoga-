@@ -231,7 +231,7 @@ const HomePage = () => {
             <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300">
               <div className="relative h-48 overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1635101003219-3c1d41f12f3f" 
+                  src="https://images.unsplash.com/photo-1622587133988-70349a7942c8" 
                   alt="Hatha Yoga" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
