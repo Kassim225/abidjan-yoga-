@@ -257,7 +257,7 @@ const HomePage = () => {
             <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300">
               <div className="relative h-48 overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1506126613408-eca07ce68773" 
+                  src="https://images.unsplash.com/photo-1567770320036-4d9a1f113c66" 
                   alt="Vinyasa Flow" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
