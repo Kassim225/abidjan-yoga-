@@ -728,8 +728,8 @@ const AboutPage = () => (
             <Card className="border-none shadow-2xl bg-white hover:shadow-3xl transition-all duration-700 transform hover:-translate-y-4 overflow-hidden">
               <div className="relative h-80 overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1717839419301-75b91d4b5f7e" 
-                  alt="Koffi Asante" 
+                  src="https://customer-assets.emergentagent.com/job_zenflow-abidjan/artifacts/92s18mv5_WhatsApp%20Image%202025-08-12%20at%209.40.28%20PM%20%281%29.jpeg" 
+                  alt="Othniel Bamba" 
                   className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
@@ -742,14 +742,14 @@ const AboutPage = () => (
               </div>
               
               <CardHeader className="p-6 text-center">
-                <CardTitle className="text-2xl font-serif text-sage-800 mb-2">Koffi Asante</CardTitle>
+                <CardTitle className="text-2xl font-serif text-sage-800 mb-2">Othniel Bamba</CardTitle>
                 <CardDescription className="text-sage-600 font-medium">Maître du Mouvement Conscient</CardDescription>
                 <div className="w-16 h-0.5 bg-gradient-to-r from-sage-400 to-gold-400 mx-auto mt-3"></div>
               </CardHeader>
               
               <CardContent className="px-6 pb-6">
                 <p className="text-sage-600 mb-6 text-center leading-relaxed">
-                  Koffi transforme chaque séance en danse sacrée. Son énergie vibrant et sa 
+                  Othniel transforme chaque séance en danse sacrée. Son énergie vibrante et sa 
                   technique parfaite éveillent la force intérieure et la grâce naturelle.
                 </p>
                 <div className="flex flex-wrap justify-center gap-2">
