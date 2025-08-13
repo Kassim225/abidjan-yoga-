@@ -445,12 +445,16 @@ const HomePage = () => {
             Rejoignez notre communauté et découvrez les bienfaits du yoga dans un cadre exceptionnel
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-white text-sage-700 hover:bg-cream-50 px-8 py-4 rounded-full text-lg font-medium">
-              Cours d'essai gratuit
-            </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-sage-700 px-8 py-4 rounded-full text-lg font-medium">
-              Voir les horaires
-            </Button>
+            <Link to="/courses">
+              <Button size="lg" className="bg-white text-sage-700 hover:bg-cream-50 px-8 py-4 rounded-full text-lg font-medium">
+                Cours d'essai gratuit
+              </Button>
+            </Link>
+            <Link to="/courses">
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-sage-700 px-8 py-4 rounded-full text-lg font-medium">
+                Voir les horaires
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
