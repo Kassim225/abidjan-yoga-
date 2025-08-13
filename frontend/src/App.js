@@ -489,7 +489,7 @@ const Footer = () => {
               <li><Link to="/courses" className="text-sage-300 hover:text-white transition-colors">Cours</Link></li>
               <li><Link to="/retreats" className="text-sage-300 hover:text-white transition-colors">Retraites</Link></li>
               <li><Link to="/training" className="text-sage-300 hover:text-white transition-colors">Formations</Link></li>
-              <li><Link to="/blog" className="text-sage-300 hover:text-white transition-colors">Blog</Link></li>
+              <li><Link to="/wellness" className="text-sage-300 hover:text-white transition-colors">Bien-être</Link></li>
             </ul>
           </div>
 
