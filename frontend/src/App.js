@@ -346,9 +346,11 @@ const HomePage = () => {
                   <span className="text-sage-700">Équipements de qualité premium</span>
                 </div>
               </div>
-              <Button className="mt-8 bg-sage-600 hover:bg-sage-700 text-white px-8 py-3 rounded-full">
-                Visiter notre studio
-              </Button>
+              <Link to="/contact">
+                <Button className="mt-8 bg-sage-600 hover:bg-sage-700 text-white px-8 py-3 rounded-full">
+                  Visiter notre studio
+                </Button>
+              </Link>
             </div>
             <div className="relative">
               <img 
