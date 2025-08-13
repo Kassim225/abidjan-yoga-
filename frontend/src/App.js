@@ -523,7 +523,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center">
                 <Mail className="h-4 w-4 text-sage-400 mr-2" />
-                <span className="text-sage-300 text-sm">info@abidjan-yoga.ci</span>
+                <span className="text-sage-300 text-sm">support@abidjanyoga.com</span>
               </div>
               <div className="flex items-center">
                 <Clock className="h-4 w-4 text-sage-400 mr-2" />
