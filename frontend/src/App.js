@@ -252,9 +252,11 @@ const HomePage = () => {
               <CardContent>
                 <div className="flex items-center justify-between">
                   <span className="text-gold-600 font-semibold">À partir de 15 000 FCFA</span>
-                  <Button size="sm" className="bg-sage-600 hover:bg-sage-700 text-white rounded-full">
-                    En savoir plus
-                  </Button>
+                  <Link to="/courses">
+                    <Button size="sm" className="bg-sage-600 hover:bg-sage-700 text-white rounded-full">
+                      En savoir plus
+                    </Button>
+                  </Link>
                 </div>
               </CardContent>
             </Card>
