@@ -1558,10 +1558,462 @@ const RetreatsPage = () => (
 
 const TrainingPage = () => (
   <div className="pt-24 min-h-screen bg-cream-50">
-    <div className="max-w-4xl mx-auto px-4 py-16">
-      <h1 className="text-4xl font-serif text-sage-800 mb-8">Formations de professeurs</h1>
-      <p className="text-lg text-sage-600">Contenu à venir...</p>
-    </div>
+    {/* Hero Section */}
+    <section className="relative py-20 bg-gradient-to-br from-sage-50 to-cream-100">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12">
+          <h1 className="text-5xl md:text-6xl font-serif font-light text-sage-800 mb-6">
+            Formation de Professeurs de Yoga
+          </h1>
+          <p className="text-2xl md:text-3xl font-serif font-light text-gold-600 mb-6">
+            Transformez votre passion en vocation
+          </p>
+          <p className="text-xl text-sage-600 max-w-4xl mx-auto leading-relaxed">
+            Notre programme de formation de professeurs de yoga est conçu pour ceux qui souhaitent 
+            approfondir leur pratique, comprendre la philosophie du yoga et partager cet art ancestral avec le monde. 
+            Que vous envisagiez d'enseigner ou simplement d'élever votre pratique à un nouveau niveau, 
+            cette formation vous offre un parcours complet et transformateur.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    {/* Program Overview Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+          <div>
+            <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-6">
+              Notre programme
+            </h2>
+            
+            <div className="space-y-6">
+              <div className="flex items-start">
+                <Clock className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Durée</h3>
+                  <p className="text-sage-600">200 heures (certification internationale Yoga Alliance)</p>
+                </div>
+              </div>
+              
+              <div className="flex items-start">
+                <BookOpen className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Format</h3>
+                  <p className="text-sage-600">En présentiel au studio et modules en ligne</p>
+                </div>
+              </div>
+              
+              <div className="flex items-start">
+                <Award className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Certification</h3>
+                  <p className="text-sage-600">Reconnue internationalement par Yoga Alliance</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div className="relative">
+            <img 
+              src="https://images.unsplash.com/photo-1554244933-d876deb6b2ff" 
+              alt="Formation yoga professeur" 
+              className="w-full h-96 object-cover rounded-2xl shadow-2xl"
+            />
+            <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gold-200 rounded-full opacity-60"></div>
+            <div className="absolute -top-6 -right-6 w-24 h-24 bg-sage-200 rounded-full opacity-60"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Curriculum Section */}
+    <section className="py-20 bg-gradient-to-br from-cream-50 to-sage-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-6">
+            Contenu de la formation
+          </h2>
+          <p className="text-xl text-sage-600 max-w-3xl mx-auto leading-relaxed">
+            Un programme complet qui couvre tous les aspects essentiels de l'enseignement du yoga
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-sage-500 to-sage-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Users className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800 text-center">Techniques de yoga</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Postures (asanas), respiration (pranayama), méditation, alignement, ajustements
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-gold-500 to-gold-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <BookOpen className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800 text-center">Philosophie & histoire</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Origines du yoga, textes fondamentaux, éthique de l'enseignement
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-sage-600 to-sage-700 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Heart className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800 text-center">Anatomie & physiologie</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Compréhension du corps humain et prévention des blessures
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-gold-600 to-gold-700 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <User className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800 text-center">Pédagogie</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Structure d'un cours, adaptation aux différents publics, communication
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-sage-500 to-sage-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Award className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800 text-center">Pratique d'enseignement</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Mises en situation, retours constructifs, développement de la confiance
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Target Audience Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="relative">
+            <img 
+              src="https://images.unsplash.com/photo-1665781665870-3364a8b5626f" 
+              alt="Étudiants yoga formation" 
+              className="w-full h-96 object-cover rounded-2xl shadow-2xl"
+            />
+            <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-sage-200 rounded-full opacity-60"></div>
+            <div className="absolute -top-6 -left-6 w-24 h-24 bg-gold-200 rounded-full opacity-60"></div>
+          </div>
+          
+          <div>
+            <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-6">
+              Pour qui ?
+            </h2>
+            
+            <div className="space-y-6">
+              <div className="flex items-start">
+                <Heart className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Pratiquants passionnés</h3>
+                  <p className="text-sage-600">
+                    Pratiquants réguliers de yoga souhaitant devenir enseignants et partager leur passion
+                  </p>
+                </div>
+              </div>
+              
+              <div className="flex items-start">
+                <Mountain className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Chercheurs de sagesse</h3>
+                  <p className="text-sage-600">
+                    Personnes désirant approfondir leurs connaissances personnelles et spirituelles
+                  </p>
+                </div>
+              </div>
+              
+              <div className="flex items-start">
+                <Users className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Professionnels du bien-être</h3>
+                  <p className="text-sage-600">
+                    Coachs, kinés, thérapeutes cherchant à élargir leurs compétences et services
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Benefits Section */}
+    <section className="py-20 bg-gradient-to-br from-sage-50 to-cream-100">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-6">
+            Avantages de la formation
+          </h2>
+          <p className="text-xl text-sage-600 max-w-3xl mx-auto leading-relaxed">
+            Une formation complète avec un accompagnement personnalisé pour votre réussite
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2 p-8">
+            <div className="flex items-start">
+              <div className="w-12 h-12 bg-gradient-to-br from-sage-500 to-sage-600 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                <Award className="h-6 w-6 text-white" />
+              </div>
+              <div>
+                <h3 className="text-xl font-serif font-semibold text-sage-800 mb-2">
+                  Encadrement expert
+                </h3>
+                <p className="text-sage-600 leading-relaxed">
+                  Formateurs expérimentés et certifiés vous accompagnent tout au long de votre parcours
+                </p>
+              </div>
+            </div>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2 p-8">
+            <div className="flex items-start">
+              <div className="w-12 h-12 bg-gradient-to-br from-gold-500 to-gold-600 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                <Users className="h-6 w-6 text-white" />
+              </div>
+              <div>
+                <h3 className="text-xl font-serif font-semibold text-sage-800 mb-2">
+                  Groupes réduits
+                </h3>
+                <p className="text-sage-600 leading-relaxed">
+                  Suivi personnalisé avec des groupes limités pour une attention individuelle
+                </p>
+              </div>
+            </div>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2 p-8">
+            <div className="flex items-start">
+              <div className="w-12 h-12 bg-gradient-to-br from-sage-600 to-sage-700 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                <Globe className="h-6 w-6 text-white" />
+              </div>
+              <div>
+                <h3 className="text-xl font-serif font-semibold text-sage-800 mb-2">
+                  Certification internationale
+                </h3>
+                <p className="text-sage-600 leading-relaxed">
+                  Diplôme reconnu mondialement par Yoga Alliance pour enseigner partout
+                </p>
+              </div>
+            </div>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2 p-8">
+            <div className="flex items-start">
+              <div className="w-12 h-12 bg-gradient-to-br from-gold-600 to-gold-700 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                <Heart className="h-6 w-6 text-white" />
+              </div>
+              <div>
+                <h3 className="text-xl font-serif font-semibold text-sage-800 mb-2">
+                  Accès privilégié
+                </h3>
+                <p className="text-sage-600 leading-relaxed">
+                  Cours réguliers gratuits pendant la formation et réseau professionnel
+                </p>
+              </div>
+            </div>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Upcoming Sessions Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-4">
+            Prochaines sessions
+          </h2>
+          <p className="text-lg text-sage-600 max-w-2xl mx-auto">
+            Choisissez la formule qui correspond le mieux à votre emploi du temps
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {/* Session 1 */}
+          <Card className="border-none shadow-xl bg-gradient-to-r from-sage-50 to-cream-50 hover:shadow-2xl transition-all duration-500 overflow-hidden">
+            <div className="p-8">
+              <div className="flex items-center mb-4">
+                <Calendar className="h-5 w-5 text-gold-600 mr-2" />
+                <Badge className="bg-sage-100 text-sage-700 text-sm">Février - Juin 2026</Badge>
+              </div>
+              <h3 className="text-2xl font-serif font-semibold text-sage-800 mb-3">
+                📅 Session Week-ends & Soirées
+              </h3>
+              <p className="text-sage-600 leading-relaxed mb-6">
+                Formation étalée sur plusieurs mois, idéale pour les personnes en activité. 
+                Cours les week-ends et certains soirs de semaine.
+              </p>
+              <div className="flex items-center justify-between">
+                <div className="flex items-center">
+                  <Clock className="h-4 w-4 text-sage-600 mr-1" />
+                  <span className="text-sage-600 text-sm">Format flexible</span>
+                </div>
+                <Button className="bg-sage-600 hover:bg-sage-700 text-white rounded-full px-6">
+                  S'inscrire
+                </Button>
+              </div>
+            </div>
+          </Card>
+
+          {/* Session 2 */}
+          <Card className="border-none shadow-xl bg-gradient-to-r from-cream-50 to-sage-50 hover:shadow-2xl transition-all duration-500 overflow-hidden">
+            <div className="p-8">
+              <div className="flex items-center mb-4">
+                <Calendar className="h-5 w-5 text-gold-600 mr-2" />
+                <Badge className="bg-gold-100 text-gold-700 text-sm">Août - Novembre 2026</Badge>
+              </div>
+              <h3 className="text-2xl font-serif font-semibold text-sage-800 mb-3">
+                📅 Session Intensive
+              </h3>
+              <p className="text-sage-600 leading-relaxed mb-6">
+                Formation accélérée en semaine pour une immersion totale. 
+                Parfaite pour ceux qui peuvent se consacrer pleinement.
+              </p>
+              <div className="flex items-center justify-between">
+                <div className="flex items-center">
+                  <Clock className="h-4 w-4 text-sage-600 mr-1" />
+                  <span className="text-sage-600 text-sm">Temps plein</span>
+                </div>
+                <Button className="bg-sage-600 hover:bg-sage-700 text-white rounded-full px-6">
+                  S'inscrire
+                </Button>
+              </div>
+            </div>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Pricing Section */}
+    <section className="py-20 bg-gradient-to-br from-cream-50 to-sage-50">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-4">
+            Tarifs et inscription
+          </h2>
+          <p className="text-lg text-sage-600 max-w-2xl mx-auto">
+            Un investissement dans votre avenir professionnel et personnel
+          </p>
+        </div>
+
+        <Card className="border-none shadow-2xl bg-white text-center overflow-hidden">
+          <div className="relative">
+            <img 
+              src="https://images.pexels.com/photos/13811763/pexels-photo-13811763.jpeg" 
+              alt="Formation certification" 
+              className="w-full h-64 object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+            <div className="absolute bottom-4 left-0 right-0 text-white">
+              <h3 className="text-2xl font-serif font-bold">Formation Professeur 200H</h3>
+            </div>
+          </div>
+          
+          <CardContent className="p-8">
+            <div className="mb-6">
+              <div className="text-5xl font-bold text-sage-800 mb-2">1 800 000</div>
+              <div className="text-sage-600 text-lg">FCFA</div>
+              <div className="text-sm text-sage-500 mt-2">Formation complète 200 heures</div>
+            </div>
+            
+            <div className="space-y-4 mb-8">
+              <div className="flex items-center justify-center">
+                <Award className="h-5 w-5 text-gold-600 mr-2" />
+                <span className="text-sage-700">Certification Yoga Alliance</span>
+              </div>
+              <div className="flex items-center justify-center">
+                <Users className="h-5 w-5 text-sage-600 mr-2" />
+                <span className="text-sage-700">Groupes réduits (max 12 personnes)</span>
+              </div>
+              <div className="flex items-center justify-center">
+                <BookOpen className="h-5 w-5 text-sage-600 mr-2" />
+                <span className="text-sage-700">Manuel et matériel inclus</span>
+              </div>
+            </div>
+            
+            <div className="border-t border-sage-100 pt-6 mb-6">
+              <p className="text-sage-600 mb-2">
+                <strong>Paiement échelonné possible</strong>
+              </p>
+              <p className="text-sage-600 text-sm">
+                Acompte de 400 000 FCFA pour confirmer l'inscription
+              </p>
+            </div>
+            
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Button size="lg" className="flex-1 bg-sage-600 hover:bg-sage-700 text-white py-3 rounded-full">
+                Demander la brochure
+              </Button>
+              <Button size="lg" variant="outline" className="flex-1 border-sage-600 text-sage-600 hover:bg-sage-600 hover:text-white py-3 rounded-full">
+                S'inscrire en ligne
+              </Button>
+            </div>
+          </CardContent>
+        </Card>
+      </div>
+    </section>
+
+    {/* Call to Action */}
+    <section className="py-20 bg-gradient-to-r from-sage-600 via-sage-700 to-sage-800 text-white relative overflow-hidden">
+      <div className="absolute inset-0 opacity-10">
+        <div className="absolute top-10 left-10 w-24 h-24 border border-white rounded-full"></div>
+        <div className="absolute top-20 right-20 w-16 h-16 border border-white rounded-full"></div>
+        <div className="absolute bottom-10 left-1/3 w-20 h-20 border border-white rounded-full"></div>
+      </div>
+      
+      <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 relative z-10">
+        <h2 className="text-4xl md:text-5xl font-serif font-light mb-6">
+          Abidjan Yoga Studio
+        </h2>
+        <p className="text-2xl font-light mb-4">
+          Former les enseignants de demain, inspirer les pratiquants d'aujourd'hui
+        </p>
+        <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto leading-relaxed">
+          Rejoignez notre communauté d'enseignants passionnés et contribuez à répandre 
+          les bienfaits du yoga en Côte d'Ivoire et au-delà.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button size="lg" className="bg-white text-sage-700 hover:bg-cream-50 px-8 py-4 rounded-full text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300">
+            Commencer ma formation
+          </Button>
+          <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-sage-700 px-8 py-4 rounded-full text-lg font-medium transition-all duration-300">
+            Rendez-vous d'information
+          </Button>
+        </div>
+      </div>
+    </section>
   </div>
 );
 
