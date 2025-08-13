@@ -2444,8 +2444,8 @@ const ContactPage = () => {
                   <Phone className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="text-lg font-semibold text-sage-800 mb-1">📱 Téléphone</h3>
-                    <a href="tel:+22505059293232" className="text-sage-600 hover:text-sage-800 transition-colors">
-                      +225 05 05 92 93 32
+                    <a href="tel:+22507475223228" className="text-sage-600 hover:text-sage-800 transition-colors">
+                      +225 07 47 523 228
                     </a>
                   </div>
                 </div>
