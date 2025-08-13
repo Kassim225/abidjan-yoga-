@@ -2376,7 +2376,7 @@ function App() {
             <Route path="/courses" element={<CoursesPage />} />
             <Route path="/retreats" element={<RetreatsPage />} />
             <Route path="/training" element={<TrainingPage />} />
-            <Route path="/blog" element={<BlogPage />} />
+            <Route path="/wellness" element={<WellnessPage />} />
             <Route path="/contact" element={<ContactPage />} />
           </Routes>
         </main>
