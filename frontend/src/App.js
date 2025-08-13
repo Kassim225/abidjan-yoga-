@@ -39,7 +39,7 @@ const Header = () => {
     { name: 'Cours', href: '/courses' },
     { name: 'Retraites', href: '/retreats' },
     { name: 'Formations', href: '/training' },
-    { name: 'Blog', href: '/blog' },
+    { name: 'Bien-être', href: '/wellness' },
     { name: 'Contact', href: '/contact' }
   ];
 
