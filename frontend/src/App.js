@@ -148,12 +148,16 @@ const HomePage = () => {
             Découvrez la paix et la sérénité à travers nos cours de yoga authentiques au cœur d'Abidjan
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-sage-600 hover:bg-sage-700 text-white px-8 py-4 rounded-full text-lg font-medium">
-              Commencer maintenant
-            </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-sage-800 px-8 py-4 rounded-full text-lg font-medium">
-              Découvrir nos cours
-            </Button>
+            <Link to="/wellness">
+              <Button size="lg" className="bg-sage-600 hover:bg-sage-700 text-white px-8 py-4 rounded-full text-lg font-medium">
+                Commencer maintenant
+              </Button>
+            </Link>
+            <Link to="/courses">
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-sage-800 px-8 py-4 rounded-full text-lg font-medium">
+                Découvrir nos cours
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
