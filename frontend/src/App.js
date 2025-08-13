@@ -1031,9 +1031,11 @@ const CoursesPage = () => (
               </p>
               <div className="flex items-center justify-between">
                 <span className="text-gold-600 font-semibold">À partir de 8 000 FCFA</span>
-                <Button size="sm" className="bg-sage-600 hover:bg-sage-700 text-white rounded-full">
-                  Réserver
-                </Button>
+                <Link to="/contact">
+                  <Button size="sm" className="bg-sage-600 hover:bg-sage-700 text-white rounded-full">
+                    Réserver
+                  </Button>
+                </Link>
               </div>
             </CardContent>
           </Card>
