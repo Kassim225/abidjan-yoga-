@@ -1227,10 +1227,332 @@ const CoursesPage = () => (
 
 const RetreatsPage = () => (
   <div className="pt-24 min-h-screen bg-cream-50">
-    <div className="max-w-4xl mx-auto px-4 py-16">
-      <h1 className="text-4xl font-serif text-sage-800 mb-8">Retraites & Événements</h1>
-      <p className="text-lg text-sage-600">Contenu à venir...</p>
-    </div>
+    {/* Hero Section */}
+    <section className="relative py-20 bg-gradient-to-br from-sage-50 to-cream-100">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12">
+          <h1 className="text-5xl md:text-6xl font-serif font-light text-sage-800 mb-6">
+            Retraites & Événements
+          </h1>
+          <p className="text-2xl md:text-3xl font-serif font-light text-gold-600 mb-6">
+            Des expériences uniques pour nourrir le corps et l'esprit
+          </p>
+          <p className="text-xl text-sage-600 max-w-4xl mx-auto leading-relaxed">
+            Chez Abidjan Yoga Studio, nous aimons créer des moments hors du quotidien pour 
+            approfondir la pratique du yoga, se ressourcer et rencontrer une communauté inspirante. 
+            Nos retraites et événements sont ouverts à tous, que vous soyez débutant ou pratiquant avancé.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    {/* Wellbeing Retreats Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+          <div>
+            <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-6">
+              Nos retraites bien-être
+            </h2>
+            <p className="text-xl text-sage-600 mb-8 leading-relaxed">
+              Offrez-vous une parenthèse loin du stress quotidien.
+            </p>
+            
+            <div className="space-y-6">
+              <div className="flex items-start">
+                <Calendar className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Durée</h3>
+                  <p className="text-sage-600">De 1 à 7 jours</p>
+                </div>
+              </div>
+              
+              <div className="flex items-start">
+                <MapPin className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Lieu</h3>
+                  <p className="text-sage-600">
+                    Environnements calmes et inspirants (plages, nature, hôtels de charme 
+                    en Côte d'Ivoire et à l'étranger)
+                  </p>
+                </div>
+              </div>
+              
+              <div className="flex items-start">
+                <BookOpen className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Programme</h3>
+                  <p className="text-sage-600">
+                    Séances de yoga matin et soir, méditation, ateliers thématiques 
+                    (respiration, alignement, nutrition saine), moments de détente et découvertes locales
+                  </p>
+                </div>
+              </div>
+              
+              <div className="flex items-start">
+                <Heart className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Objectifs</h3>
+                  <p className="text-sage-600">
+                    Se reconnecter à soi, libérer les tensions, retrouver l'énergie et la paix intérieure
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div className="relative">
+            <img 
+              src="https://images.unsplash.com/photo-1545205597-3d9d02c29597" 
+              alt="Retraite yoga plage" 
+              className="w-full h-96 object-cover rounded-2xl shadow-2xl"
+            />
+            <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gold-200 rounded-full opacity-60"></div>
+            <div className="absolute -top-6 -right-6 w-24 h-24 bg-sage-200 rounded-full opacity-60"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Special Events Section */}
+    <section className="py-20 bg-gradient-to-br from-cream-50 to-sage-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-6">
+            Nos événements spéciaux
+          </h2>
+          <p className="text-xl text-sage-600 max-w-3xl mx-auto leading-relaxed">
+            Tout au long de l'année, nous organisons des rencontres et ateliers pour enrichir votre pratique
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-sage-500 to-sage-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Users className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800 text-center">Ateliers de perfectionnement</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Postures spécifiques, transitions, pranayama
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-gold-500 to-gold-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Sun className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800 text-center">Journées bien-être</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Yoga, méditation, massages, brunchs sains
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-sage-600 to-sage-700 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Heart className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800 text-center">Cours caritatifs</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Événements pour soutenir des causes locales
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-gold-600 to-gold-700 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Award className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800 text-center">Masterclass</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Avec des enseignants invités internationaux
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Upcoming Events Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-4">
+            Prochains rendez-vous
+          </h2>
+          <p className="text-lg text-sage-600 max-w-2xl mx-auto">
+            Ne manquez pas nos événements à venir pour vivre des expériences transformatrices
+          </p>
+        </div>
+
+        <div className="space-y-8">
+          {/* Event 1 - Grand-Bassam Retreat */}
+          <Card className="border-none shadow-xl bg-gradient-to-r from-sage-50 to-cream-50 hover:shadow-2xl transition-all duration-500 overflow-hidden">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+              <div className="lg:col-span-1">
+                <img 
+                  src="https://images.unsplash.com/photo-1560698253-b38d46fd31a0" 
+                  alt="Retraite Grand-Bassam" 
+                  className="w-full h-64 lg:h-full object-cover"
+                />
+              </div>
+              <div className="lg:col-span-2 p-6">
+                <div className="flex items-center mb-4">
+                  <Calendar className="h-5 w-5 text-gold-600 mr-2" />
+                  <Badge className="bg-gold-100 text-gold-700 text-sm">15-17 Novembre 2025</Badge>
+                </div>
+                <h3 className="text-2xl font-serif font-semibold text-sage-800 mb-3">
+                  📅 Retraite Yoga & Nature – Grand-Bassam
+                </h3>
+                <p className="text-sage-600 leading-relaxed mb-4">
+                  Du 15 au 17 novembre 2025 – 3 jours pour respirer, étirer et rayonner au bord de l'océan.
+                </p>
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center">
+                    <MapPin className="h-4 w-4 text-sage-600 mr-1" />
+                    <span className="text-sage-600 text-sm">Grand-Bassam, Côte d'Ivoire</span>
+                  </div>
+                  <Button className="bg-sage-600 hover:bg-sage-700 text-white rounded-full px-6">
+                    Réserver
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </Card>
+
+          {/* Event 2 - Vinyasa Workshop */}
+          <Card className="border-none shadow-xl bg-gradient-to-r from-cream-50 to-sage-50 hover:shadow-2xl transition-all duration-500 overflow-hidden">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+              <div className="lg:col-span-1">
+                <img 
+                  src="https://images.unsplash.com/photo-1561579890-3ace74d8e378" 
+                  alt="Atelier Vinyasa Flow" 
+                  className="w-full h-64 lg:h-full object-cover"
+                />
+              </div>
+              <div className="lg:col-span-2 p-6">
+                <div className="flex items-center mb-4">
+                  <Calendar className="h-5 w-5 text-gold-600 mr-2" />
+                  <Badge className="bg-gold-100 text-gold-700 text-sm">5 Octobre 2025</Badge>
+                </div>
+                <h3 className="text-2xl font-serif font-semibold text-sage-800 mb-3">
+                  📅 Atelier Vinyasa Flow Intensif
+                </h3>
+                <p className="text-sage-600 leading-relaxed mb-4">
+                  Le 5 octobre 2025 – Approfondissez vos enchaînements et votre respiration.
+                </p>
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center">
+                    <Clock className="h-4 w-4 text-sage-600 mr-1" />
+                    <span className="text-sage-600 text-sm">1 journée intensive</span>
+                  </div>
+                  <Button className="bg-sage-600 hover:bg-sage-700 text-white rounded-full px-6">
+                    Réserver
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </Card>
+
+          {/* Event 3 - Sunset Yoga */}
+          <Card className="border-none shadow-xl bg-gradient-to-r from-sage-50 to-cream-50 hover:shadow-2xl transition-all duration-500 overflow-hidden">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+              <div className="lg:col-span-1">
+                <img 
+                  src="https://images.unsplash.com/photo-1602827114685-efbb2717da9f" 
+                  alt="Yoga coucher du soleil" 
+                  className="w-full h-64 lg:h-full object-cover"
+                />
+              </div>
+              <div className="lg:col-span-2 p-6">
+                <div className="flex items-center mb-4">
+                  <Calendar className="h-5 w-5 text-gold-600 mr-2" />
+                  <Badge className="bg-gold-100 text-gold-700 text-sm">28 Septembre 2025</Badge>
+                </div>
+                <h3 className="text-2xl font-serif font-semibold text-sage-800 mb-3">
+                  📅 Yoga au coucher du soleil – Abidjan Plateau
+                </h3>
+                <p className="text-sage-600 leading-relaxed mb-4">
+                  Le 28 septembre 2025 – Séance spéciale en plein air avec vue sur la lagune.
+                </p>
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center">
+                    <MapPin className="h-4 w-4 text-sage-600 mr-1" />
+                    <span className="text-sage-600 text-sm">Plateau, Abidjan</span>
+                  </div>
+                  <Button className="bg-sage-600 hover:bg-sage-700 text-white rounded-full px-6">
+                    Réserver
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Booking Info Section */}
+    <section className="py-20 bg-gradient-to-br from-sage-50 to-cream-100">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-6">
+          Réservation
+        </h2>
+        <p className="text-xl text-sage-600 mb-8 leading-relaxed">
+          Les places sont limitées pour garantir un accompagnement personnalisé.
+        </p>
+        <p className="text-lg text-sage-600 mb-8">
+          ➡ Consultez notre calendrier complet et réservez votre place dès aujourd'hui.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button size="lg" className="bg-sage-600 hover:bg-sage-700 text-white px-8 py-4 rounded-full text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300">
+            Voir le calendrier complet
+          </Button>
+          <Button size="lg" variant="outline" className="border-sage-600 text-sage-600 hover:bg-sage-600 hover:text-white px-8 py-4 rounded-full text-lg font-medium transition-all duration-300">
+            Nous contacter
+          </Button>
+        </div>
+      </div>
+    </section>
+
+    {/* Call to Action */}
+    <section className="py-20 bg-gradient-to-r from-sage-600 via-sage-700 to-sage-800 text-white relative overflow-hidden">
+      <div className="absolute inset-0 opacity-10">
+        <div className="absolute top-10 left-10 w-24 h-24 border border-white rounded-full"></div>
+        <div className="absolute top-20 right-20 w-16 h-16 border border-white rounded-full"></div>
+        <div className="absolute bottom-10 left-1/3 w-20 h-20 border border-white rounded-full"></div>
+      </div>
+      
+      <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 relative z-10">
+        <h2 className="text-4xl md:text-5xl font-serif font-light mb-6">
+          Créons ensemble des souvenirs inoubliables
+        </h2>
+        <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto leading-relaxed">
+          Rejoignez-nous pour des expériences transformatrices qui nourriront votre âme 
+          et créeront des liens durables avec une communauté bienveillante.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button size="lg" className="bg-white text-sage-700 hover:bg-cream-50 px-8 py-4 rounded-full text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300">
+            Découvrir nos retraites
+          </Button>
+          <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-sage-700 px-8 py-4 rounded-full text-lg font-medium transition-all duration-300">
+            S'inscrire à un événement
+          </Button>
+        </div>
+      </div>
+    </section>
   </div>
 );
 
