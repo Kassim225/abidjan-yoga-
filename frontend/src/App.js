@@ -2534,7 +2534,7 @@ const ContactPage = () => {
                       value={formData.telephone}
                       onChange={handleChange}
                       className="w-full px-4 py-3 border border-sage-200 rounded-lg focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-colors"
-                      placeholder="+225 XX XX XX XX XX"
+                      placeholder="+225 07 XX XX XX XX"
                     />
                   </div>
                 </div>
