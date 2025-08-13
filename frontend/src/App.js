@@ -2648,7 +2648,7 @@ const ContactPage = () => {
                   </div>
                   <div className="flex items-center justify-center">
                     <Phone className="h-5 w-5 text-sage-600 mr-2" />
-                    <span className="text-sage-700">+225 05 05 92 93 32</span>
+                    <span className="text-sage-700">+225 07 47 523 228</span>
                   </div>
                 </div>
               </CardContent>
