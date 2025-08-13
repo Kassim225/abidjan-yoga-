@@ -2354,14 +2354,338 @@ const WellnessPage = () => (
   </div>
 );
 
-const ContactPage = () => (
-  <div className="pt-24 min-h-screen bg-cream-50">
-    <div className="max-w-4xl mx-auto px-4 py-16">
-      <h1 className="text-4xl font-serif text-sage-800 mb-8">Contactez-nous</h1>
-      <p className="text-lg text-sage-600">Contenu à venir...</p>
+const ContactPage = () => {
+  const [formData, setFormData] = useState({
+    nom: '',
+    prenom: '',
+    email: '',
+    telephone: '',
+    sujet: '',
+    message: ''
+  });
+
+  const handleChange = (e) => {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value
+    });
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    try {
+      // Here you would normally send to your backend
+      console.log('Form submitted:', formData);
+      alert('Votre message a été envoyé avec succès ! Nous vous répondrons sous 24-48h.');
+      // Reset form
+      setFormData({
+        nom: '',
+        prenom: '',
+        email: '',
+        telephone: '',
+        sujet: '',
+        message: ''
+      });
+    } catch (error) {
+      alert('Une erreur est survenue. Veuillez réessayer.');
+    }
+  };
+
+  return (
+    <div className="pt-24 min-h-screen bg-cream-50">
+      {/* Hero Section */}
+      <section className="relative py-20 bg-gradient-to-br from-sage-50 to-cream-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h1 className="text-5xl md:text-6xl font-serif font-light text-sage-800 mb-6">
+              Contactez-nous
+            </h1>
+            <p className="text-2xl md:text-3xl font-serif font-light text-gold-600 mb-6">
+              Nous sommes là pour vous
+            </p>
+            <p className="text-xl text-sage-600 max-w-4xl mx-auto leading-relaxed">
+              Une question, un renseignement sur nos cours, ou envie de réserver une séance ? 
+              L'équipe d'Abidjan Yoga Studio est à votre écoute et prête à vous accompagner.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Info & Form Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            {/* Contact Information */}
+            <div>
+              <h2 className="text-4xl font-serif font-light text-sage-800 mb-8">
+                Nos coordonnées
+              </h2>
+              
+              <div className="space-y-6">
+                <div className="flex items-start">
+                  <MapPin className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                  <div>
+                    <h3 className="text-lg font-semibold text-sage-800 mb-1">📍 Adresse</h3>
+                    <p className="text-sage-600">Abidjan, Riviera Palmeraie</p>
+                  </div>
+                </div>
+                
+                <div className="flex items-start">
+                  <Mail className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                  <div>
+                    <h3 className="text-lg font-semibold text-sage-800 mb-1">📧 E-mail</h3>
+                    <a href="mailto:support@abidjanyoga.com" className="text-sage-600 hover:text-sage-800 transition-colors">
+                      support@abidjanyoga.com
+                    </a>
+                  </div>
+                </div>
+                
+                <div className="flex items-start">
+                  <Phone className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                  <div>
+                    <h3 className="text-lg font-semibold text-sage-800 mb-1">📱 Téléphone</h3>
+                    <a href="tel:+22505059293232" className="text-sage-600 hover:text-sage-800 transition-colors">
+                      +225 05 05 92 93 32
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              {/* Contact Image */}
+              <div className="mt-8 relative">
+                <img 
+                  src="https://images.unsplash.com/photo-1573496358961-3c82861ab8f4" 
+                  alt="Équipe Abidjan Yoga Studio" 
+                  className="w-full h-64 object-cover rounded-2xl shadow-lg"
+                />
+                <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gold-200 rounded-full opacity-60"></div>
+                <div className="absolute -top-4 -left-4 w-16 h-16 bg-sage-200 rounded-full opacity-60"></div>
+              </div>
+            </div>
+
+            {/* Contact Form */}
+            <div>
+              <h2 className="text-4xl font-serif font-light text-sage-800 mb-2">
+                Formulaire de contact
+              </h2>
+              <p className="text-sage-600 mb-8">
+                (Les champs marqués d'un * sont obligatoires)
+              </p>
+
+              <form onSubmit={handleSubmit} className="space-y-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <label htmlFor="nom" className="block text-sm font-medium text-sage-800 mb-2">
+                      Nom *
+                    </label>
+                    <input
+                      type="text"
+                      id="nom"
+                      name="nom"
+                      required
+                      value={formData.nom}
+                      onChange={handleChange}
+                      className="w-full px-4 py-3 border border-sage-200 rounded-lg focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-colors"
+                      placeholder="Votre nom"
+                    />
+                  </div>
+                  
+                  <div>
+                    <label htmlFor="prenom" className="block text-sm font-medium text-sage-800 mb-2">
+                      Prénom
+                    </label>
+                    <input
+                      type="text"
+                      id="prenom"
+                      name="prenom"
+                      value={formData.prenom}
+                      onChange={handleChange}
+                      className="w-full px-4 py-3 border border-sage-200 rounded-lg focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-colors"
+                      placeholder="Votre prénom"
+                    />
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <label htmlFor="email" className="block text-sm font-medium text-sage-800 mb-2">
+                      E-mail *
+                    </label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      required
+                      value={formData.email}
+                      onChange={handleChange}
+                      className="w-full px-4 py-3 border border-sage-200 rounded-lg focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-colors"
+                      placeholder="votre@email.com"
+                    />
+                  </div>
+                  
+                  <div>
+                    <label htmlFor="telephone" className="block text-sm font-medium text-sage-800 mb-2">
+                      Téléphone
+                    </label>
+                    <input
+                      type="tel"
+                      id="telephone"
+                      name="telephone"
+                      value={formData.telephone}
+                      onChange={handleChange}
+                      className="w-full px-4 py-3 border border-sage-200 rounded-lg focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-colors"
+                      placeholder="+225 XX XX XX XX XX"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label htmlFor="sujet" className="block text-sm font-medium text-sage-800 mb-2">
+                    Sujet *
+                  </label>
+                  <select
+                    id="sujet"
+                    name="sujet"
+                    required
+                    value={formData.sujet}
+                    onChange={handleChange}
+                    className="w-full px-4 py-3 border border-sage-200 rounded-lg focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-colors"
+                  >
+                    <option value="">Choisissez un sujet</option>
+                    <option value="cours">Informations sur les cours</option>
+                    <option value="reservation">Réservation de séance</option>
+                    <option value="formation">Formation de professeur</option>
+                    <option value="retraite">Retraites et événements</option>
+                    <option value="bien-etre">Services bien-être</option>
+                    <option value="autre">Autre demande</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label htmlFor="message" className="block text-sm font-medium text-sage-800 mb-2">
+                    Message *
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    required
+                    rows={6}
+                    value={formData.message}
+                    onChange={handleChange}
+                    className="w-full px-4 py-3 border border-sage-200 rounded-lg focus:ring-2 focus:ring-sage-500 focus:border-transparent transition-colors resize-none"
+                    placeholder="Décrivez votre demande..."
+                  ></textarea>
+                </div>
+
+                <Button 
+                  type="submit" 
+                  size="lg" 
+                  className="w-full bg-sage-600 hover:bg-sage-700 text-white py-4 rounded-lg text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300"
+                >
+                  Envoyer
+                </Button>
+              </form>
+
+              <p className="mt-6 text-sm text-sage-600 text-center">
+                Une fois le formulaire envoyé, nous vous répondrons sous 24 à 48 heures ouvrables.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Hours & Location Section */}
+      <section className="py-20 bg-gradient-to-br from-cream-50 to-sage-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            {/* Hours */}
+            <Card className="border-none shadow-lg bg-white p-8 hover:shadow-xl transition-shadow duration-300">
+              <CardHeader className="pb-6">
+                <div className="w-16 h-16 bg-gradient-to-br from-sage-500 to-sage-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                  <Clock className="h-8 w-8 text-white" />
+                </div>
+                <CardTitle className="text-2xl font-serif text-sage-800 text-center">
+                  Horaires d'accueil
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="flex justify-between items-center">
+                  <span className="text-sage-700 font-medium">Lundi – Vendredi</span>
+                  <span className="text-sage-600">8h30 – 20h00</span>
+                </div>
+                <Separator className="bg-sage-100" />
+                <div className="flex justify-between items-center">
+                  <span className="text-sage-700 font-medium">Samedi</span>
+                  <span className="text-sage-600">9h00 – 18h00</span>
+                </div>
+                <Separator className="bg-sage-100" />
+                <div className="flex justify-between items-center">
+                  <span className="text-sage-700 font-medium">Dimanche</span>
+                  <span className="text-sage-600">fermé (sauf événements spéciaux)</span>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Location */}
+            <Card className="border-none shadow-lg bg-white p-8 hover:shadow-xl transition-shadow duration-300">
+              <CardHeader className="pb-6">
+                <div className="w-16 h-16 bg-gradient-to-br from-gold-500 to-gold-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                  <MapPin className="h-8 w-8 text-white" />
+                </div>
+                <CardTitle className="text-2xl font-serif text-sage-800 text-center">
+                  Venez nous rencontrer
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="text-center">
+                <p className="text-sage-600 leading-relaxed mb-6">
+                  Notre studio est situé au cœur de la Riviera Palmeraie à Abidjan, 
+                  facilement accessible et entouré d'un environnement calme et verdoyant.
+                </p>
+                <div className="space-y-3">
+                  <div className="flex items-center justify-center">
+                    <MapPin className="h-5 w-5 text-gold-600 mr-2" />
+                    <span className="text-sage-700">Riviera Palmeraie, Abidjan</span>
+                  </div>
+                  <div className="flex items-center justify-center">
+                    <Phone className="h-5 w-5 text-sage-600 mr-2" />
+                    <span className="text-sage-700">+225 05 05 92 93 32</span>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Call to Action */}
+      <section className="py-20 bg-gradient-to-r from-sage-600 via-sage-700 to-sage-800 text-white relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-10 left-10 w-24 h-24 border border-white rounded-full"></div>
+          <div className="absolute top-20 right-20 w-16 h-16 border border-white rounded-full"></div>
+          <div className="absolute bottom-10 left-1/3 w-20 h-20 border border-white rounded-full"></div>
+        </div>
+        
+        <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 relative z-10">
+          <h2 className="text-4xl md:text-5xl font-serif font-light mb-6">
+            Nous avons hâte de vous rencontrer
+          </h2>
+          <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto leading-relaxed">
+            Que ce soit pour une simple question ou pour commencer votre parcours yoga, 
+            notre équipe est là pour vous accompagner avec bienveillance.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="lg" className="bg-white text-sage-700 hover:bg-cream-50 px-8 py-4 rounded-full text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300">
+              Nous appeler maintenant
+            </Button>
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-sage-700 px-8 py-4 rounded-full text-lg font-medium transition-all duration-300">
+              Nous rendre visite
+            </Button>
+          </div>
+        </div>
+      </section>
     </div>
-  </div>
-);
+  );
+};
 
 // Main App Component
 function App() {
