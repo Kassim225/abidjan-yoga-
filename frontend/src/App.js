@@ -1404,7 +1404,7 @@ const RetreatsPage = () => (
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
               <div className="lg:col-span-1">
                 <img 
-                  src="https://images.unsplash.com/photo-1560698253-b38d46fd31a0" 
+                  src="https://images.unsplash.com/photo-1554244933-d876deb6b2ff" 
                   alt="Retraite Grand-Bassam" 
                   className="w-full h-64 lg:h-full object-cover"
                 />
@@ -1438,7 +1438,7 @@ const RetreatsPage = () => (
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
               <div className="lg:col-span-1">
                 <img 
-                  src="https://images.unsplash.com/photo-1561579890-3ace74d8e378" 
+                  src="https://images.unsplash.com/photo-1612991977455-7bf9e67d899c" 
                   alt="Atelier Vinyasa Flow" 
                   className="w-full h-64 lg:h-full object-cover"
                 />
@@ -1472,7 +1472,7 @@ const RetreatsPage = () => (
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
               <div className="lg:col-span-1">
                 <img 
-                  src="https://images.unsplash.com/photo-1602827114685-efbb2717da9f" 
+                  src="https://images.unsplash.com/photo-1529693662653-9d480530a697" 
                   alt="Yoga coucher du soleil" 
                   className="w-full h-64 lg:h-full object-cover"
                 />
