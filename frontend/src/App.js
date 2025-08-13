@@ -2017,12 +2017,340 @@ const TrainingPage = () => (
   </div>
 );
 
-const BlogPage = () => (
+const WellnessPage = () => (
   <div className="pt-24 min-h-screen bg-cream-50">
-    <div className="max-w-4xl mx-auto px-4 py-16">
-      <h1 className="text-4xl font-serif text-sage-800 mb-8">Blog & Conseils bien-être</h1>
-      <p className="text-lg text-sage-600">Contenu à venir...</p>
-    </div>
+    {/* Hero Section */}
+    <section className="relative py-20 bg-gradient-to-br from-sage-50 to-cream-100">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12">
+          <h1 className="text-5xl md:text-6xl font-serif font-light text-sage-800 mb-6">
+            Bien-être & Yoga
+          </h1>
+          <p className="text-2xl md:text-3xl font-serif font-light text-gold-600 mb-6">
+            Un espace pour prendre soin de vous
+          </p>
+          <p className="text-xl text-sage-600 max-w-4xl mx-auto leading-relaxed">
+            Chez Abidjan Yoga Studio, le bien-être ne se limite pas aux postures de yoga. 
+            Nous proposons un ensemble de pratiques et de soins complémentaires pour harmoniser le corps, l'esprit et l'âme. 
+            Notre objectif : vous aider à vous sentir mieux dans votre corps et plus apaisé dans votre quotidien.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    {/* Wellness Services Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-4">
+            Nos services bien-être
+          </h2>
+          <p className="text-lg text-sage-600 max-w-2xl mx-auto">
+            Une gamme complète de soins pour votre équilibre physique et mental
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {/* Massages */}
+          <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <div className="relative h-48 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1591343395082-e120087004b4" 
+                alt="Massages relaxants" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="text-xl font-serif font-semibold">Massages relaxants</h3>
+              </div>
+            </div>
+            <CardContent className="p-6">
+              <p className="text-sage-600 leading-relaxed">
+                Soulagez les tensions musculaires, améliorez la circulation et retrouvez un état de détente profonde.
+              </p>
+            </CardContent>
+          </Card>
+
+          {/* Meditation */}
+          <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <div className="relative h-48 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1585330056789-f14b39921aae" 
+                alt="Méditation guidée" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="text-xl font-serif font-semibold">Méditation guidée</h3>
+              </div>
+            </div>
+            <CardContent className="p-6">
+              <p className="text-sage-600 leading-relaxed">
+                Apprenez à calmer votre mental et à cultiver la pleine conscience pour une paix intérieure durable.
+              </p>
+            </CardContent>
+          </Card>
+
+          {/* Pranayama */}
+          <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <div className="relative h-48 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1554244933-d876deb6b2ff" 
+                alt="Respiration consciente" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="text-xl font-serif font-semibold">Respiration consciente</h3>
+              </div>
+            </div>
+            <CardContent className="p-6">
+              <p className="text-sage-600 leading-relaxed">
+                Techniques pour améliorer l'oxygénation, réduire le stress et équilibrer l'énergie vitale.
+              </p>
+            </CardContent>
+          </Card>
+
+          {/* Nutrition */}
+          <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <div className="relative h-48 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1667890785988-8da12fd0989b" 
+                alt="Nutrition santé" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="text-xl font-serif font-semibold">Ateliers nutrition</h3>
+              </div>
+            </div>
+            <CardContent className="p-6">
+              <p className="text-sage-600 leading-relaxed">
+                Conseils pour adopter une alimentation équilibrée et adaptée à votre mode de vie.
+              </p>
+            </CardContent>
+          </Card>
+
+          {/* Yoga Nidra */}
+          <Card className="group border-none shadow-lg overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <div className="relative h-48 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1585330056789-f14b39921aae" 
+                alt="Yoga Nidra" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 to-transparent"></div>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="text-xl font-serif font-semibold">Relaxation profonde</h3>
+              </div>
+            </div>
+            <CardContent className="p-6">
+              <p className="text-sage-600 leading-relaxed">
+                Une pratique allongée qui régénère le corps et l'esprit en profondeur avec le Yoga Nidra.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Benefits Section */}
+    <section className="py-20 bg-gradient-to-br from-cream-50 to-sage-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-4">
+            Bienfaits sur le corps et l'esprit
+          </h2>
+          <p className="text-lg text-sage-600 max-w-2xl mx-auto">
+            Découvrez comment nos services transforment votre bien-être au quotidien
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-sage-500 to-sage-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Heart className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800">Réduction du stress</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Diminution significative du stress et de l'anxiété grâce aux techniques de relaxation
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-gold-500 to-gold-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <User className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800">Amélioration posturale</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Meilleure souplesse et correction de la posture pour un corps plus harmonieux
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-sage-600 to-sage-700 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Sun className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800">Énergie vitale</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Stimulation et harmonisation de votre énergie pour plus de vitalité au quotidien
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-gold-600 to-gold-700 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Moon className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800">Qualité du sommeil</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Amélioration significative de la qualité du sommeil et de la récupération
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="border-none shadow-lg bg-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+            <CardHeader className="text-center pb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-sage-500 to-sage-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <Heart className="h-8 w-8 text-white" />
+              </div>
+              <CardTitle className="text-xl font-serif text-sage-800">Système immunitaire</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-sage-600 leading-relaxed">
+                Renforcement naturel de vos défenses immunitaires par le bien-être global
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    </section>
+
+    {/* Target Audience Section */}
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="relative">
+            <img 
+              src="https://images.unsplash.com/photo-1585330056789-f14b39921aae" 
+              alt="Pour qui bien-être" 
+              className="w-full h-96 object-cover rounded-2xl shadow-2xl"
+            />
+            <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-sage-200 rounded-full opacity-60"></div>
+            <div className="absolute -top-6 -left-6 w-24 h-24 bg-gold-200 rounded-full opacity-60"></div>
+          </div>
+          
+          <div>
+            <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-6">
+              Pour qui ?
+            </h2>
+            
+            <div className="space-y-6">
+              <div className="flex items-start">
+                <Heart className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Pratiquants de yoga</h3>
+                  <p className="text-sage-600">
+                    Ceux qui veulent compléter leur pratique du yoga avec des soins holistiques
+                  </p>
+                </div>
+              </div>
+              
+              <div className="flex items-start">
+                <Sun className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Personnes fatiguées ou stressées</h3>
+                  <p className="text-sage-600">
+                    Celles qui cherchent à se régénérer et retrouver leur énergie vitale
+                  </p>
+                </div>
+              </div>
+              
+              <div className="flex items-start">
+                <Users className="h-6 w-6 text-gold-600 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-lg font-semibold text-sage-800 mb-2">Chercheurs d'équilibre</h3>
+                  <p className="text-sage-600">
+                    Celles et ceux en quête d'un équilibre global entre corps et esprit
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Booking Section */}
+    <section className="py-20 bg-gradient-to-br from-sage-50 to-cream-100">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 className="text-4xl md:text-5xl font-serif font-light text-sage-800 mb-6">
+          Réservez votre moment bien-être
+        </h2>
+        <div className="space-y-4 mb-8">
+          <div className="flex items-center justify-center">
+            <Calendar className="h-5 w-5 text-gold-600 mr-3" />
+            <span className="text-sage-700 text-lg">📅 Séances sur rendez-vous uniquement</span>
+          </div>
+          <div className="flex items-center justify-center">
+            <MapPin className="h-5 w-5 text-sage-600 mr-3" />
+            <span className="text-sage-700 text-lg">📍 Abidjan Yoga Studio – Cocody, Abidjan</span>
+          </div>
+        </div>
+        <p className="text-lg text-sage-600 mb-8">
+          ➡ Réservez en ligne ou par téléphone
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button size="lg" className="bg-sage-600 hover:bg-sage-700 text-white px-8 py-4 rounded-full text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300">
+            Réserver en ligne
+          </Button>
+          <Button size="lg" variant="outline" className="border-sage-600 text-sage-600 hover:bg-sage-600 hover:text-white px-8 py-4 rounded-full text-lg font-medium transition-all duration-300">
+            Nous appeler
+          </Button>
+        </div>
+      </div>
+    </section>
+
+    {/* Call to Action */}
+    <section className="py-20 bg-gradient-to-r from-sage-600 via-sage-700 to-sage-800 text-white relative overflow-hidden">
+      <div className="absolute inset-0 opacity-10">
+        <div className="absolute top-10 left-10 w-24 h-24 border border-white rounded-full"></div>
+        <div className="absolute top-20 right-20 w-16 h-16 border border-white rounded-full"></div>
+        <div className="absolute bottom-10 left-1/3 w-20 h-20 border border-white rounded-full"></div>
+      </div>
+      
+      <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 relative z-10">
+        <h2 className="text-4xl md:text-5xl font-serif font-light mb-6">
+          Votre bien-être est notre priorité
+        </h2>
+        <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto leading-relaxed">
+          Offrez-vous le cadeau du bien-être avec nos services personnalisés. 
+          Prenez soin de vous, vous le méritez.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button size="lg" className="bg-white text-sage-700 hover:bg-cream-50 px-8 py-4 rounded-full text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300">
+            Découvrir nos soins
+          </Button>
+          <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-sage-700 px-8 py-4 rounded-full text-lg font-medium transition-all duration-300">
+            Prendre rendez-vous
+          </Button>
+        </div>
+      </div>
+    </section>
   </div>
 );
 
