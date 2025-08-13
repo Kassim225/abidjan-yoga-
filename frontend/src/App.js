@@ -767,7 +767,7 @@ const AboutPage = () => (
               <div className="relative h-80 overflow-hidden">
                 <img 
                   src="https://images.pexels.com/photos/1051838/pexels-photo-1051838.jpeg" 
-                  alt="Fatou Sanogo" 
+                  alt="Kady Kouyate" 
                   className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-sage-900/70 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
@@ -780,14 +780,14 @@ const AboutPage = () => (
               </div>
               
               <CardHeader className="p-6 text-center">
-                <CardTitle className="text-2xl font-serif text-sage-800 mb-2">Fatou Sanogo</CardTitle>
+                <CardTitle className="text-2xl font-serif text-sage-800 mb-2">Kady Kouyate</CardTitle>
                 <CardDescription className="text-sage-600 font-medium">Gardienne de la Sérénité</CardDescription>
                 <div className="w-16 h-0.5 bg-gradient-to-r from-sage-400 to-gold-400 mx-auto mt-3"></div>
               </CardHeader>
               
               <CardContent className="px-6 pb-6">
                 <p className="text-sage-600 mb-6 text-center leading-relaxed">
-                  Fatou guide vers les profondeurs de l'être intérieur. Sa voix douce et sa 
+                  Kady guide vers les profondeurs de l'être intérieur. Sa voix douce et sa 
                   présence paisible ouvrent les portes de la méditation et de la guérison spirituelle.
                 </p>
                 <div className="flex flex-wrap justify-center gap-2">
